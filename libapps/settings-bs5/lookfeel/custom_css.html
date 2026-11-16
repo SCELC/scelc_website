@@ -1,12 +1,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link
-    href="https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600;1,700&display=swap"
-    rel="stylesheet">
-<link rel="stylesheet"
-    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600;1,700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
 <link rel="stylesheet" href="https://use.typekit.net/qff1sgz.css">
-
 <style>
     body {
         padding: 65px 0 0;
@@ -68,10 +64,6 @@
     }
 
     /* BS3 / layout utility shims */
-    .text-end {
-        float: right;
-    }
-
     .pull-right {
         float: right !important;
     }
@@ -375,11 +367,7 @@
     }
 
     #homepage-tagline {
-        display: inline-block;
-        margin-top: 10px;
-        max-width: 60%;
         color: #fff;
-        font-size: 26px;
     }
 
     .btn-hp {
@@ -407,7 +395,6 @@
     /* Responsive Header & Tagline Media Queries */
     @media (max-width: 575.98px) {
         #homepage-tagline {
-            max-width: 60%;
             font-size: 0.8em;
         }
 
@@ -425,8 +412,6 @@
 
     @media (min-width: 576px) and (max-width: 767.98px) {
         #homepage-tagline {
-            margin-top: 10px;
-            max-width: 60%;
             font-size: 1.0em;
         }
 
@@ -444,8 +429,6 @@
 
     @media (min-width: 768px) and (max-width: 991.98px) {
         #homepage-tagline {
-            margin-top: 10px;
-            max-width: 60%;
             font-size: 1.2em;
         }
 
@@ -491,6 +474,10 @@
         #custom-header .navbar-nav>li>a {
             line-height: 72px;
             font-size: 0.9375rem;
+        }
+
+        #homepage-tagline {
+            font-size: 26px;
         }
     }
 
