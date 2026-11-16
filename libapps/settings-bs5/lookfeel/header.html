@@ -1,6 +1,6 @@
 <header id="custom-header">
     <nav class="navbar navbar-expand-md navbar-light fixed-top">
-        <div class="container-fluid">
+        <div class="container-fluid" id="navbar-container">
             <!-- Brand and toggle get grouped for better mobile display -->
             <a class="navbar-brand" href="/home">
                 <img alt="" class="img-responsive img-fluid" src="https://d2jv02qf7xgjwx.cloudfront.net/accounts/389894/images/Logo-Full_Color.png">
@@ -74,7 +74,8 @@
                         <a class="nav-link" href="/contact-us">Contact Us</a>
                     </li>
                 </ul>
-                <form class="d-flex" role="search" method="GET" action="/srch.php">
+                <!-- show full search form only on large (>1200px) screens -->
+                <form class="d-none d-xl-flex" role="search" method="GET" action="/srch.php">
                     <div class="input-group">
                         <input type="text" class="form-control" name="q" id="nav-search" placeholder="Search SCELC"
                             aria-label="Search">
@@ -82,6 +83,14 @@
                                 aria-hidden="true"></i><span class="visually-hidden">Search</span></button>
                     </div>
                 </form>
+                <!-- medium & smaller screens get a link to the search page -->
+                <ul class="nav navbar-nav navbar-right d-xl-none">
+                    <li>
+                        <a href="/srch.php">
+                            <span class="visually-hidden">Search</span><i class="fa fa-search" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                </ul>
             </div>
         </div>
     </nav>
