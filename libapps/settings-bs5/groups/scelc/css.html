@@ -1,0 +1,342 @@
+<style>
+    /*homepage*/
+    #homepage-template #s-lg-guide-header-info {
+        display: none;
+    }
+
+    #homepage-template .s-lib-main {
+        padding-top: 0;
+    }
+
+    .cta {
+        background-color: #323e63;
+        color: #fff;
+        padding: 25px 0 20px;
+    }
+
+    .cta .s-lib-box {
+        background-color: transparent;
+        margin-bottom: 0;
+    }
+
+    #homepage-tagline {
+        display: inline-block;
+        margin-top: 10px;
+    }
+
+    .btn-hp {
+        color: #323e63;
+        background-color: #eab649;
+        font-size: 2rem;
+        font-weight: 600;
+        border-radius: 20px;
+        margin: 1rem;
+    }
+
+    .btn-hp:hover,
+    .btn-hp:active,
+    .btn-hp:focus {
+        background-color: #323e63;
+        color: #eab649;
+        border-color: #eab649;
+    }
+
+    .audience-events {
+        padding: 4rem 0 2rem;
+    }
+
+    .btn-audience {
+        font-size: 2.4rem;
+        font-weight: 600;
+        border-radius: 20px;
+        color: #fff;
+        background-color: #789fc7;
+        margin-top: 20px;
+    }
+
+    .btn-audience:hover,
+    .btn-audience:active,
+    .btn-audience:focus {
+        background-color: #fff;
+        color: #789fc7;
+        border-color: #789fc7;
+    }
+
+    .features {
+        padding: 3rem 0 0;
+    }
+
+    .features .s-lib-box {
+        background-color: transparent;
+    }
+
+    #s-lg-box-30484567 .slick-prev:before,
+    #s-lg-box-30484567 .slick-next:before {
+        font-size: 30px;
+    }
+
+    #s-lg-box-30484567 .slick-slider {
+        margin-left: 30px !important;
+        margin-right: 30px !important;
+    }
+
+    #s-lg-box-30484567 .slick-prev {
+        left: -30px;
+    }
+
+    #s-lg-box-30484567 .slick-next {
+        right: -35px;
+    }
+
+    .qlinks {
+        padding: 20px 0;
+    }
+
+    #s-lg-box-30484573 .material-symbols-outlined {
+        line-height: 1.75;
+    }
+
+    #s-lg-box-30484573 ul {
+        list-style: none;
+        padding-inline-start: 0;
+    }
+
+    #s-lg-box-30484573 li {
+        padding-bottom: 4px;
+    }
+
+    #s-lg-box-32598979 li a {
+        display: flex;
+        border-bottom: 1px solid #bbb;
+        text-decoration: none;
+        align-items: center;
+        font-weight: 500;
+        font-size: 2rem;
+        padding: 6px;
+        margin: 3px;
+    }
+
+    #s-lg-box-30484573 li a>span:first-child {
+        flex: 1 1 95%;
+        padding: 1rem;
+    }
+
+    #s-lg-box-30484573 li:nth-child(1) a {
+        background: linear-gradient(to right, #fff 50%, #eab649 50%) left;
+        background-size: 201% 100%;
+    }
+
+    #s-lg-box-30484573 li:nth-child(1) a>span:last-child {
+        flex: 1 1 5%;
+        background-color: #eab649;
+        padding: 1rem;
+        color: #000;
+    }
+
+    #s-lg-box-30484573 li:nth-child(2) a {
+        background: linear-gradient(to right, #fff 50%, #789fc7 50%) left;
+        background-size: 201% 100%;
+    }
+
+    #s-lg-box-30484573 li:nth-child(2) a>span:last-child {
+        flex: 1 1 5%;
+        background-color: #789fc7;
+        padding: 1rem;
+        color: #fff;
+    }
+
+    #s-lg-box-30484573 li:nth-child(3) a {
+        background: linear-gradient(to right, #fff 50%, #323e63 50%) left;
+        background-size: 201% 100%;
+    }
+
+    #s-lg-box-30484573 li:nth-child(3) a>span:last-child {
+        flex: 1 1 5%;
+        background-color: #323e63;
+        padding: 1rem;
+        color: #fff;
+    }
+
+    #s-lg-box-30484573 li:nth-child(4) a {
+        background: linear-gradient(to right, #fff 50%, #bdc83b 50%) left;
+        background-size: 201% 100%;
+    }
+
+    #s-lg-box-30484573 li:nth-child(4) a>span:last-child {
+        flex: 1 1 5%;
+        background-color: #bdc83b;
+        padding: 1rem;
+        color: #000;
+    }
+
+    #s-lg-box-30484573 li:nth-child(5) a {
+        background: linear-gradient(to right, #fff 50%, #106a7f 50%) left;
+        background-size: 201% 100%;
+    }
+
+    #s-lg-box-30484573 li:nth-child(5) a>span:last-child {
+        flex: 1 1 5%;
+        background-color: #106a7f;
+        padding: 1rem;
+        color: #fff;
+    }
+
+    #s-lg-box-30484573 li a:hover {
+        background-position: right;
+        color: #fff;
+    }
+
+    #s-lg-box-30484573 li:nth-child(1) a:hover,
+    #s-lg-box-30484573 li:nth-child(4) a:hover {
+        color: #000;
+    }
+
+    .image-overlay {
+        background-image:
+            linear-gradient(to bottom, rgba(50, 62, 99, .4), rgba(50, 62, 99, .6)),
+            url('https://libapps.s3.amazonaws.com/customers/7758/images/fachry-zella-devandra-qm6h8Uzmgq0-unsplash.jpg');
+        background-size: cover;
+        background-repeat: no-repeat;
+        padding: 20% 10%;
+        color: #fff;
+        margin-top: 5px;
+        cursor: pointer;
+    }
+
+    .image-overlay a {
+        color: #ffffff;
+    }
+
+    .image-overlay a:hover {
+        color: #ffffff;
+        text-decoration: none;
+    }
+
+    /*for vendors, for libraries*/
+    #vendors-template #s-lg-guide-header-info,
+    #libraries-template #s-lg-guide-header-info,
+    #committee-template #s-lg-guide-header-info {
+        display: none;
+    }
+
+    #vendors-template .s-lib-main,
+    #libraries-template .s-lib-main,
+    #committee-template .s-lib-main {
+        padding-top: 0;
+    }
+
+    .audience-row {
+        background-color: rgba(120, 159, 199, .2);
+        padding-top: 20px;
+    }
+
+    .audience-row .s-lib-box,
+    .aud-highlight .s-lib-box {
+        background-color: transparent;
+    }
+
+    .aud-highlight {
+        background-color: rgba(189, 200, 59, .2);
+        padding-top: 20px;
+    }
+
+    .aud-content-col-1,
+    .aud-content-col-2,
+    .aud-features {
+        padding-top: 20px;
+    }
+
+    #vendors-template .s-lib-box-title,
+    #libraries-template .s-lib-box-title {
+        background-color: transparent;
+        text-align: center;
+    }
+
+    #vendors-template .s-lib-box-title:after,
+    #libraries-template .s-lib-box-title:after {
+        position: absolute;
+        content: '';
+        height: 2px;
+        width: 220px;
+        background-color: #bdc83b;
+        left: 0;
+        right: 0;
+        text-align: center;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    #vendors-template .s-lg-link-list,
+    #libraries-template .s-lg-link-list {
+        list-style: none;
+        padding-inline-start: 0;
+    }
+
+
+
+    /********* SCELC Style Updates *********/
+    /* Active menu button */
+    #s-lg-tabs-container .nav-pills>.active>a,
+    #s-lg-tabs-container .nav-pills>.active>button {
+        background-color: white;
+        font-weight: 600;
+        color: #323e63;
+    }
+
+    /* Active on hover menu link  */
+    #s-lg-tabs-container .nav-pills>.active>a,
+    #s-lg-tabs-container .nav-pills>li>a:hover {
+        background-color: white;
+        font-weight: 600;
+        border-style: none;
+        border-width: 0px;
+    }
+
+    /* active menu link */
+    #s-lg-tabs-container .nav-pills>.active>a,
+    #s-lg-tabs-container .nav-pills>li>a {
+        border-style: none;
+        outline: 0;
+        background-color: white;
+    }
+
+    /* hides arrow */
+    #s-lg-guide-tabs li a::after {
+        display: none;
+    }
+
+    /* removes border from menu elements */
+    #s-lg-tabs-container .nav-tabs>.active>a:hover,
+    #s-lg-tabs-container .nav-pills>.active>a:hover,
+    #s-lg-tabs-container .nav-tabs>.active>button:hover,
+    #s-lg-tabs-container .nav-pills>.active>button:hover {
+        color: #323e63;
+        cursor: pointer;
+        background-color: white;
+        border: none;
+    }
+
+    /* removes dotted on focus styling from menu element on hover */
+    #s-lg-tabs-container .nav-tabs>.active>a:hover,
+    #s-lg-tabs-container .nav-pills>.active a:hover,
+    a:active,
+    a:focus {
+        outline: 0;
+    }
+
+    .s-lib-box .s-lib-box-title {
+        font-weight: 500;
+    }
+
+    /* Vendors Template overrides */
+    #s-lg-box-32623952>h2,
+    #s-lg-box-30980074>h2 {
+        font-size: 3.2em;
+        text-align: left !important;
+    }
+
+    #s-lg-box-32623952>.s-lib-box-title:after,
+    #s-lg-box-30980074 .s-lib-box-title:after {
+        background-color: transparent;
+    }
+</style>
