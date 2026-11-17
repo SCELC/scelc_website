@@ -72,12 +72,26 @@
         float: left !important;
     }
 
+    /* Font Awesome CSS includes this but this is a copy of
+    BS5's .visually-hidden class */
+    .sr-only {
+        width: 1px !important;
+        height: 1px !important;
+        padding: 0 !important;
+        margin: -1px !important;
+        overflow: hidden !important;
+        clip: rect(0,0,0,0) !important;
+        white-space: nowrap !important;
+        border: 0 !important
+    }
+    /* End shims */
+
     .s-lib-side-borders {
         padding-left: 15px;
         padding-right: 15px;
     }
 
-    .alert>.s-lg-link-weight-contrast {
+    .alert > .s-lg-link-weight-contrast {
         font-weight: 400;
         padding-bottom: 20px;
         border-bottom: 1px #ced0d1 solid;
