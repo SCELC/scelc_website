@@ -606,4 +606,12 @@
     #s-lg-box-32598980-container {
         padding-top: 80px;
     }
+
+    /* Hide Springshare branded footer on pages without templates:
+    1) list of blog posts, 2) single blog post, 3) search */
+    .posts-view-list #s-lib-footer-public,
+    .blog-single-post #s-lib-footer-public,
+    .s-lib-public-body #s-lib-footer-public {
+        display: none;
+    }
 </style>
