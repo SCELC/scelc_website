@@ -200,22 +200,34 @@
         display: none;
     }
 
-    #s-lg-tabs-container .nav-pills>.active>a,
-    #s-lg-tabs-container .nav-pills>li>a,
-    #s-lg-guide-tabs>ul>li.nav-item a,
-    #s-lg-guide-tabs>ul>li.nav-item a.active {
+    #s-lg-tabs-container .nav-pills > li > a,
+    #s-lg-guide-tabs > ul > li.nav-item a,
+    #s-lg-guide-tabs > ul > li.nav-item a.active {
+        border-bottom: 0 !important;
         border-color: #bbb;
         font-size: 1.125rem;
         font-weight: normal;
         text-decoration: none;
     }
 
+    #s-lg-guide-tabs > ul.nav-tabs > li.nav-item a,
+    #s-lg-guide-tabs > ul.nav-tabs > li.nav-item a.active,
+    #s-lg-tabs-container ul.nav-pills > li > a.active {
+        font-weight: bold;
+    }
+
+    /* This stops the active tab from "moving" 1px when
+    hovered because it loses its 1px border */
+    #s-lg-guide-tabs > ul > li.nav-item a.active {
+        border: 1px transparent;
+    }
+
     #s-lg-guide-tabs li a::after {
+        background-color: #eab649;
+        color: #000;
         content: '\e5c8';
         font-family: 'Material Symbols Outlined';
         padding: 4px 8px;
-        background-color: #eab649;
-        color: #000;
     }
 
     #s-lg-guide-tabs li a {
@@ -223,7 +235,7 @@
         justify-content: space-between;
     }
 
-    #s-lg-tabs-container .nav-pills>li>a {
+    #s-lg-tabs-container .nav-pills > li > a {
         padding: 0;
     }
 
@@ -231,7 +243,8 @@
         padding: 4px 15px;
     }
 
-    #s-lg-guide-tabs>ul>li {
+    /* Do not apply to .nav-tabs where we want them horizontal */
+    #s-lg-guide-tabs > ul.nav-pills > li {
         display: block;
         width: 100%;
     }
