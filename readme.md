@@ -9,4 +9,5 @@ The directory structure _roughly_ mirrors where files live on the LibApps admin 
 ## Bootstrap 5 Migration To Do
 
 - [x] Download all _used_ templates to this repo
-- [ ] Convert `pad-` classes to new `p` structure
+- [x] Convert `pad-` classes to new `p` structure
+- [ ] Summarize my BS5 changes doc here
