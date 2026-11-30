@@ -411,14 +411,16 @@
     }
 
     /* Responsive Header & Tagline Media Queries */
+    @media (max-width: 991.98px) {
+        #navbar-container {
+            border-bottom: 1px solid #e7e7e7;
+            padding-bottom: 10px;
+        }
+    }
+
     @media (max-width: 575.98px) {
         #homepage-tagline {
             font-size: 0.8em;
-        }
-
-         #navbar-container {
-            border-bottom: 1px solid #e7e7e7;
-            padding-bottom: 10px;
         }
 
         .btn-hp {
@@ -431,11 +433,6 @@
     @media (min-width: 576px) and (max-width: 767.98px) {
         #homepage-tagline {
             font-size: 1.0em;
-        }
-
-         #navbar-container {
-            border-bottom: 1px solid #e7e7e7;
-            padding-bottom: 10px;
         }
 
         .btn-hp {
@@ -457,29 +454,7 @@
         }
     }
 
-    /* This is pretty close to the breakpoint above, maybe they can be combined? */
-    @media (min-width: 768px) and (max-width: 1035px) {
-        #custom-header .navbar-brand {
-            margin-right: 0;
-        }
-
-        #custom-header .navbar-brand img {
-            width: 120px;
-        }
-
-        #custom-header .navbar-nav .nav-link,
-        #custom-header .navbar-nav>li>a {
-            color: #000;
-            font-size: 0.78125rem;
-            line-height: 35px;
-        }
-
-        #custom-header .dropdown-menu {
-            font-size: 0.875rem;
-        }
-    }
-
-    @media (min-width: 1036px) {
+    @media (min-width: 992px) {
         #custom-header .navbar-brand {
             margin-right: 0;
         }
