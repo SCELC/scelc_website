@@ -133,7 +133,9 @@
     }
 
     /* Buttons */
-    .btn-audience {
+    /* btn-audience used on home page beneath main carousel */
+    .btn-audience,
+    .btn-audience:visited {
         font-size: 1.4rem;
         font-weight: 600;
         border-radius: 20px;
@@ -143,9 +145,10 @@
         width: 100%;
     }
 
-    .btn-audience:hover,
-    .btn-audience:active,
-    .btn-audience:focus,
+    /* html for specificity over a:link:visited color rule */
+    html .btn-audience:hover,
+    html .btn-audience:active,
+    html .btn-audience:focus,
     .btn-audience a:hover,
     .btn-audience a:active,
     .btn-audience a:focus,
