@@ -4,7 +4,9 @@ HTML, CSS, and JavaScript of SCELC website.
 
 ## Structure
 
-The directory structure _roughly_ mirrors where files live on the LibApps admin site. The libapps folder is equivalent to https://scelc.libapps.com/libguides/ then each subfolder is a path from there e.g. settings-bs5 and each file is the final segment of the path e.g. "analytics". Some of the LibApps paths are inconsistently named, e.g. https://scelc.libapps.com/libguides/settings/lookfeel/header_footer is the BS5 "Look & Feel" and should logically have settings-bs5 in its path, so we correct for this to allow easier comparison between BS3 and BS5 styles.
+The directory structure _roughly_ mirrors where files live on the LibApps admin site. The root is equivalent to https://scelc.libapps.com/libguides/ then each subfolder is a path from there e.g. settings-bs5 and each file is the final segment of the path e.g. "analytics".
+
+Some of these files are not used in any published pages; the palooza group appears to be a prior attempt to separate the SCELCapalooza page styles, but that is done through a custom page template now.
 
 ## License
 
