@@ -1,0 +1,22 @@
+<!-- this JS applies role=presentation to the table element children of the content box
+after they have loaded to mitigate the inappropriate table layout of Springshare's
+Events/Calendar Widgets, e.g., on the Professional Development page -->
+<script>
+(function() {
+const box = document.getElementById("s-lg-box-32692970")
+function fixTable(records, observer) {
+    const tables = box.querySelectorAll('table')
+    if (tables.length) {
+        Array.from(tables).forEach(table => table.setAttribute('role', 'presentation'))
+        return observer.disconnect()
+    }
+}
+
+const options = {
+    childList: true,
+    subtree: true,
+}
+const observer = new MutationObserver(fixTable)
+observer.observe(box, options)
+})()
+</script>
